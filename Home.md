@@ -1,1 +1,1 @@
-Kaku Wiki
+Kaku Wikiz
